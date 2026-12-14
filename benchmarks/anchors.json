@@ -1,0 +1,471 @@
+{
+ "schema": "closed-loop-v3/anchors/1",
+ "source": {
+  "repository": "closed-loop-v2",
+  "tag": "v0.2.0",
+  "prereg_sha256": "b10b0ffdc293f53e92d3ec49b67dfcec1aea59e72f5ce44dc088815cc6df8b97",
+  "tuned_sha256": "c37448cf91fe29d78501c81c9704958d6c1b1c4e62b1aa3b055408d9e3dec35f",
+  "manifest_sha256": "ef133bd76cf30c1f47f28f6a6cbdc68c0d71d0c2b1e85ccb04c90a00ec10abbe",
+  "code_sha256": "79d4b7a8ebe6e205377535ed946b8b9f7ab9e56020182880ed11307575fb10a0",
+  "ledger_head": "f888b84877113bf796ccddde41b7faf78146fb7b8525c2b94307bd74f5c81ee9",
+  "ledger_entries": 4,
+  "results_sha256": "7ca05be104926ff53d37f7543a824c98f63c5613258c1a3ba403ef1966dd7fb7",
+  "full_run_number": 1,
+  "freeze_utc": "2026-11-10T13:05:52Z",
+  "full_run_utc": "2026-11-10T13:09:38Z",
+  "versions": {
+   "closed-loop": "0.1.0",
+   "closed-loop code_sha256": "c97d850eca6bffbfd49266c68d42d823c3732e789a00bf852199b07101930bda",
+   "numpy": "2.5.4",
+   "python": "3.12.13",
+   "scikit-learn": "1.9.1",
+   "scipy": "1.18.1"
+  }
+ },
+ "tuned": {
+  "estimator": {
+   "window": 50,
+   "cap": 125.0,
+   "s_min": 2.0,
+   "max_iter": 300,
+   "learning_rate": 0.05,
+   "max_leaf_nodes": 31,
+   "min_samples_leaf": 50
+  },
+  "h": 5.0,
+  "stratum_m": 35.0
+ },
+ "design": {
+  "k": 20,
+  "r": 20,
+  "stratum_m": 35.0,
+  "alpha": 0.1,
+  "gamma": 0.02,
+  "aci_window": 500,
+  "vw_steps": 10,
+  "n_folds": 5
+ },
+ "anchors": [
+  {
+   "id": "nominal/V1/open/pooled_c_lo",
+   "pointer": "/conditions/nominal/cells/V1/open/coverage_lo/estimate",
+   "reduce": null,
+   "value": 0.9653660104782105
+  },
+  {
+   "id": "nominal/V1/open/stratum_c_lo",
+   "pointer": "/conditions/nominal/cells/V1/open/stratum_coverage_lo/estimate",
+   "reduce": null,
+   "value": 0.9872941695446279
+  },
+  {
+   "id": "nominal/V1/open/stratum_units",
+   "pointer": "/conditions/nominal/cells/V1/open/stratum_units",
+   "reduce": null,
+   "value": 372.0
+  },
+  {
+   "id": "nominal/V1/closed/pooled_c_lo",
+   "pointer": "/conditions/nominal/cells/V1/closed/coverage_lo/estimate",
+   "reduce": null,
+   "value": 0.9595722044407154
+  },
+  {
+   "id": "nominal/V1/closed/stratum_c_lo",
+   "pointer": "/conditions/nominal/cells/V1/closed/stratum_coverage_lo/estimate",
+   "reduce": null,
+   "value": 0.9860479318945801
+  },
+  {
+   "id": "nominal/V1/closed/stratum_units",
+   "pointer": "/conditions/nominal/cells/V1/closed/stratum_units",
+   "reduce": null,
+   "value": 309.0
+  },
+  {
+   "id": "nominal/V1/gap_b/pooled",
+   "pointer": "/conditions/nominal/gap_b/V1/pooled/estimate",
+   "reduce": null,
+   "value": -0.005793806037495207
+  },
+  {
+   "id": "nominal/V1/gap_b/stratum",
+   "pointer": "/conditions/nominal/gap_b/V1/stratum/estimate",
+   "reduce": null,
+   "value": 0.00016732873663145812
+  },
+  {
+   "id": "nominal/V1/gap_b/stratum_units",
+   "pointer": "/conditions/nominal/gap_b/V1/stratum_units",
+   "reduce": null,
+   "value": 309.0
+  },
+  {
+   "id": "nominal/V2L/open/pooled_c_lo",
+   "pointer": "/conditions/nominal/cells/V2L/open/coverage_lo/estimate",
+   "reduce": null,
+   "value": 0.9520875960817163
+  },
+  {
+   "id": "nominal/V2L/open/stratum_c_lo",
+   "pointer": "/conditions/nominal/cells/V2L/open/stratum_coverage_lo/estimate",
+   "reduce": null,
+   "value": 0.9738704402382179
+  },
+  {
+   "id": "nominal/V2L/open/stratum_units",
+   "pointer": "/conditions/nominal/cells/V2L/open/stratum_units",
+   "reduce": null,
+   "value": 372.0
+  },
+  {
+   "id": "nominal/V2L/closed/pooled_c_lo",
+   "pointer": "/conditions/nominal/cells/V2L/closed/coverage_lo/estimate",
+   "reduce": null,
+   "value": 0.8754106369504379
+  },
+  {
+   "id": "nominal/V2L/closed/stratum_c_lo",
+   "pointer": "/conditions/nominal/cells/V2L/closed/stratum_coverage_lo/estimate",
+   "reduce": null,
+   "value": 0.8719185546540037
+  },
+  {
+   "id": "nominal/V2L/closed/stratum_units",
+   "pointer": "/conditions/nominal/cells/V2L/closed/stratum_units",
+   "reduce": null,
+   "value": 321.0
+  },
+  {
+   "id": "nominal/V2L/gap_b/pooled",
+   "pointer": "/conditions/nominal/gap_b/V2L/pooled/estimate",
+   "reduce": null,
+   "value": -0.07667695913127846
+  },
+  {
+   "id": "nominal/V2L/gap_b/stratum",
+   "pointer": "/conditions/nominal/gap_b/V2L/stratum/estimate",
+   "reduce": null,
+   "value": -0.10002164525047713
+  },
+  {
+   "id": "nominal/V2L/gap_b/stratum_units",
+   "pointer": "/conditions/nominal/gap_b/V2L/stratum_units",
+   "reduce": null,
+   "value": 321.0
+  },
+  {
+   "id": "nominal/V2L/open/final_alpha_t_min",
+   "pointer": "/conditions/nominal/methods/V2L/final_alpha_t/open",
+   "reduce": "min",
+   "value": 0.08711395557627612
+  },
+  {
+   "id": "nominal/V2L/open/final_alpha_t_max",
+   "pointer": "/conditions/nominal/methods/V2L/final_alpha_t/open",
+   "reduce": "max",
+   "value": 0.1369653214863101
+  },
+  {
+   "id": "nominal/V2L/closed/final_alpha_t_min",
+   "pointer": "/conditions/nominal/methods/V2L/final_alpha_t/closed",
+   "reduce": "min",
+   "value": 0.3485373030782953
+  },
+  {
+   "id": "nominal/V2L/closed/final_alpha_t_max",
+   "pointer": "/conditions/nominal/methods/V2L/final_alpha_t/closed",
+   "reduce": "max",
+   "value": 0.3894508824133605
+  },
+  {
+   "id": "nominal/V3L/open/pooled_c_lo",
+   "pointer": "/conditions/nominal/cells/V3L/open/coverage_lo/estimate",
+   "reduce": null,
+   "value": 0.9520875960817163
+  },
+  {
+   "id": "nominal/V3L/open/stratum_c_lo",
+   "pointer": "/conditions/nominal/cells/V3L/open/stratum_coverage_lo/estimate",
+   "reduce": null,
+   "value": 0.9738704402382179
+  },
+  {
+   "id": "nominal/V3L/open/stratum_units",
+   "pointer": "/conditions/nominal/cells/V3L/open/stratum_units",
+   "reduce": null,
+   "value": 372.0
+  },
+  {
+   "id": "nominal/V3L/closed/pooled_c_lo",
+   "pointer": "/conditions/nominal/cells/V3L/closed/coverage_lo/estimate",
+   "reduce": null,
+   "value": 0.892885147978985
+  },
+  {
+   "id": "nominal/V3L/closed/stratum_c_lo",
+   "pointer": "/conditions/nominal/cells/V3L/closed/stratum_coverage_lo/estimate",
+   "reduce": null,
+   "value": 0.8974838041599839
+  },
+  {
+   "id": "nominal/V3L/closed/stratum_units",
+   "pointer": "/conditions/nominal/cells/V3L/closed/stratum_units",
+   "reduce": null,
+   "value": 321.0
+  },
+  {
+   "id": "nominal/V3L/gap_b/pooled",
+   "pointer": "/conditions/nominal/gap_b/V3L/pooled/estimate",
+   "reduce": null,
+   "value": -0.05920244810273139
+  },
+  {
+   "id": "nominal/V3L/gap_b/stratum",
+   "pointer": "/conditions/nominal/gap_b/V3L/stratum/estimate",
+   "reduce": null,
+   "value": -0.07445639574449697
+  },
+  {
+   "id": "nominal/V3L/gap_b/stratum_units",
+   "pointer": "/conditions/nominal/gap_b/V3L/stratum_units",
+   "reduce": null,
+   "value": 321.0
+  },
+  {
+   "id": "nominal/V3L/open/final_alpha_t_min",
+   "pointer": "/conditions/nominal/methods/V3L/final_alpha_t/open",
+   "reduce": "min",
+   "value": 0.08711395557627612
+  },
+  {
+   "id": "nominal/V3L/open/final_alpha_t_max",
+   "pointer": "/conditions/nominal/methods/V3L/final_alpha_t/open",
+   "reduce": "max",
+   "value": 0.1369653214863101
+  },
+  {
+   "id": "nominal/V3L/closed/final_alpha_t_min",
+   "pointer": "/conditions/nominal/methods/V3L/final_alpha_t/closed",
+   "reduce": "min",
+   "value": 0.30246242429700754
+  },
+  {
+   "id": "nominal/V3L/closed/final_alpha_t_max",
+   "pointer": "/conditions/nominal/methods/V3L/final_alpha_t/closed",
+   "reduce": "max",
+   "value": 0.3358984392561473
+  },
+  {
+   "id": "shifted/V1/open/pooled_c_lo",
+   "pointer": "/conditions/shifted/cells/V1/open/coverage_lo/estimate",
+   "reduce": null,
+   "value": 0.9570599463171429
+  },
+  {
+   "id": "shifted/V1/open/stratum_c_lo",
+   "pointer": "/conditions/shifted/cells/V1/open/stratum_coverage_lo/estimate",
+   "reduce": null,
+   "value": 0.9825714683353668
+  },
+  {
+   "id": "shifted/V1/open/stratum_units",
+   "pointer": "/conditions/shifted/cells/V1/open/stratum_units",
+   "reduce": null,
+   "value": 179.0
+  },
+  {
+   "id": "shifted/V1/closed/pooled_c_lo",
+   "pointer": "/conditions/shifted/cells/V1/closed/coverage_lo/estimate",
+   "reduce": null,
+   "value": 0.9523639947156655
+  },
+  {
+   "id": "shifted/V1/closed/stratum_c_lo",
+   "pointer": "/conditions/shifted/cells/V1/closed/stratum_coverage_lo/estimate",
+   "reduce": null,
+   "value": 0.9703637926077622
+  },
+  {
+   "id": "shifted/V1/closed/stratum_units",
+   "pointer": "/conditions/shifted/cells/V1/closed/stratum_units",
+   "reduce": null,
+   "value": 139.0
+  },
+  {
+   "id": "shifted/V1/gap_b/pooled",
+   "pointer": "/conditions/shifted/gap_b/V1/pooled/estimate",
+   "reduce": null,
+   "value": -0.004695951601477615
+  },
+  {
+   "id": "shifted/V1/gap_b/stratum",
+   "pointer": "/conditions/shifted/gap_b/V1/stratum/estimate",
+   "reduce": null,
+   "value": -0.008679081483585368
+  },
+  {
+   "id": "shifted/V1/gap_b/stratum_units",
+   "pointer": "/conditions/shifted/gap_b/V1/stratum_units",
+   "reduce": null,
+   "value": 139.0
+  },
+  {
+   "id": "shifted/V2L/open/pooled_c_lo",
+   "pointer": "/conditions/shifted/cells/V2L/open/coverage_lo/estimate",
+   "reduce": null,
+   "value": 0.9517849210770747
+  },
+  {
+   "id": "shifted/V2L/open/stratum_c_lo",
+   "pointer": "/conditions/shifted/cells/V2L/open/stratum_coverage_lo/estimate",
+   "reduce": null,
+   "value": 0.967978156122309
+  },
+  {
+   "id": "shifted/V2L/open/stratum_units",
+   "pointer": "/conditions/shifted/cells/V2L/open/stratum_units",
+   "reduce": null,
+   "value": 179.0
+  },
+  {
+   "id": "shifted/V2L/closed/pooled_c_lo",
+   "pointer": "/conditions/shifted/cells/V2L/closed/coverage_lo/estimate",
+   "reduce": null,
+   "value": 0.9228318637487355
+  },
+  {
+   "id": "shifted/V2L/closed/stratum_c_lo",
+   "pointer": "/conditions/shifted/cells/V2L/closed/stratum_coverage_lo/estimate",
+   "reduce": null,
+   "value": 0.868195748630255
+  },
+  {
+   "id": "shifted/V2L/closed/stratum_units",
+   "pointer": "/conditions/shifted/cells/V2L/closed/stratum_units",
+   "reduce": null,
+   "value": 146.0
+  },
+  {
+   "id": "shifted/V2L/gap_b/pooled",
+   "pointer": "/conditions/shifted/gap_b/V2L/pooled/estimate",
+   "reduce": null,
+   "value": -0.02895305732833938
+  },
+  {
+   "id": "shifted/V2L/gap_b/stratum",
+   "pointer": "/conditions/shifted/gap_b/V2L/stratum/estimate",
+   "reduce": null,
+   "value": -0.09492376452215791
+  },
+  {
+   "id": "shifted/V2L/gap_b/stratum_units",
+   "pointer": "/conditions/shifted/gap_b/V2L/stratum_units",
+   "reduce": null,
+   "value": 146.0
+  },
+  {
+   "id": "shifted/V2L/open/final_alpha_t_min",
+   "pointer": "/conditions/shifted/methods/V2L/final_alpha_t/open",
+   "reduce": "min",
+   "value": 0.07077274428304411
+  },
+  {
+   "id": "shifted/V2L/open/final_alpha_t_max",
+   "pointer": "/conditions/shifted/methods/V2L/final_alpha_t/open",
+   "reduce": "max",
+   "value": 0.1256713948225688
+  },
+  {
+   "id": "shifted/V2L/closed/final_alpha_t_min",
+   "pointer": "/conditions/shifted/methods/V2L/final_alpha_t/closed",
+   "reduce": "min",
+   "value": 0.23483132549887187
+  },
+  {
+   "id": "shifted/V2L/closed/final_alpha_t_max",
+   "pointer": "/conditions/shifted/methods/V2L/final_alpha_t/closed",
+   "reduce": "max",
+   "value": 0.2859245875304126
+  },
+  {
+   "id": "shifted/V3L/open/pooled_c_lo",
+   "pointer": "/conditions/shifted/cells/V3L/open/coverage_lo/estimate",
+   "reduce": null,
+   "value": 0.9517849210770747
+  },
+  {
+   "id": "shifted/V3L/open/stratum_c_lo",
+   "pointer": "/conditions/shifted/cells/V3L/open/stratum_coverage_lo/estimate",
+   "reduce": null,
+   "value": 0.967978156122309
+  },
+  {
+   "id": "shifted/V3L/open/stratum_units",
+   "pointer": "/conditions/shifted/cells/V3L/open/stratum_units",
+   "reduce": null,
+   "value": 179.0
+  },
+  {
+   "id": "shifted/V3L/closed/pooled_c_lo",
+   "pointer": "/conditions/shifted/cells/V3L/closed/coverage_lo/estimate",
+   "reduce": null,
+   "value": 0.9283180330302848
+  },
+  {
+   "id": "shifted/V3L/closed/stratum_c_lo",
+   "pointer": "/conditions/shifted/cells/V3L/closed/stratum_coverage_lo/estimate",
+   "reduce": null,
+   "value": 0.8859383403760941
+  },
+  {
+   "id": "shifted/V3L/closed/stratum_units",
+   "pointer": "/conditions/shifted/cells/V3L/closed/stratum_units",
+   "reduce": null,
+   "value": 144.0
+  },
+  {
+   "id": "shifted/V3L/gap_b/pooled",
+   "pointer": "/conditions/shifted/gap_b/V3L/pooled/estimate",
+   "reduce": null,
+   "value": -0.023466888046789917
+  },
+  {
+   "id": "shifted/V3L/gap_b/stratum",
+   "pointer": "/conditions/shifted/gap_b/V3L/stratum/estimate",
+   "reduce": null,
+   "value": -0.07666894379232453
+  },
+  {
+   "id": "shifted/V3L/gap_b/stratum_units",
+   "pointer": "/conditions/shifted/gap_b/V3L/stratum_units",
+   "reduce": null,
+   "value": 144.0
+  },
+  {
+   "id": "shifted/V3L/open/final_alpha_t_min",
+   "pointer": "/conditions/shifted/methods/V3L/final_alpha_t/open",
+   "reduce": "min",
+   "value": 0.07077274428304411
+  },
+  {
+   "id": "shifted/V3L/open/final_alpha_t_max",
+   "pointer": "/conditions/shifted/methods/V3L/final_alpha_t/open",
+   "reduce": "max",
+   "value": 0.1256713948225688
+  },
+  {
+   "id": "shifted/V3L/closed/final_alpha_t_min",
+   "pointer": "/conditions/shifted/methods/V3L/final_alpha_t/closed",
+   "reduce": "min",
+   "value": 0.22450765570398803
+  },
+  {
+   "id": "shifted/V3L/closed/final_alpha_t_max",
+   "pointer": "/conditions/shifted/methods/V3L/final_alpha_t/closed",
+   "reduce": "max",
+   "value": 0.2661749075970209
+  }
+ ],
+ "content_sha256": "8b34cd912515d0c8d9ee45ca96d6a3d5bcfe5a96ef307b73f76bbf62c7f624d6"
+}

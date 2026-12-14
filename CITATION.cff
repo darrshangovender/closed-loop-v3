@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below. Please also acknowledge NASA's C-MAPSS data as the README asks."
+title: "closed-loop v0.3: which part of an adaptive conformal update loses remaining-life coverage under a replacement policy? A pre-registered study on NASA's C-MAPSS data"
+type: software
+license: MIT
+version: 0.3.0
+authors:
+  - family-names: Govender
+    given-names: Darrshan
+    email: darrshangovender@gmail.com
+repository-code: "https://github.com/darrshangovender/closed-loop-v3"
+keywords:
+  - conformal-prediction
+  - remaining-useful-life
+  - predictive-maintenance
+  - c-mapss
+  - censoring
+  - pre-registration

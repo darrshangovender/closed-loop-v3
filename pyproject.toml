@@ -1,0 +1,91 @@
+[project]
+name = "closed-loop-v3"
+version = "0.3.0"
+description = "closed-loop v0.3: which part of an adaptive conformal update loses remaining-life coverage under a replacement policy? A pre-registered study on NASA's C-MAPSS run-to-failure data."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+authors = [{ name = "Darrshan Govender" }]
+keywords = [
+    "conformal-prediction",
+    "remaining-useful-life",
+    "predictive-maintenance",
+    "c-mapss",
+    "censoring",
+    "pre-registration",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering",
+    "Typing :: Typed",
+]
+# closed-loop v0.2 supplies the data layer, the estimator, V1/V2L/V3L, the replay and the metrics
+# (docs/adr/0001-design.md, section 2); closed-loop v0.1 supplies the ledger, the hashes and the
+# heavy-run guard (v0.2 depends on it too, and v0.3 imports it directly, so it is named here).
+# Both are referenced by direct URL and tag only: a bare name would be resolved from PyPI, where a
+# stranger could hold it.
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "scikit-learn>=1.4",
+    # imported directly by closed_loop_v2 to fit with one thread; scikit-learn already needs it
+    "threadpoolctl>=3.1",
+    "closed-loop @ git+https://github.com/darrshangovender/closed-loop@v0.1.0",
+    "closed-loop-v2 @ git+https://github.com/darrshangovender/closed-loop-v2@v0.2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    # the upper pin keeps the formatter's output the one this repository was checked with
+    "ruff>=0.6,<0.15",
+    "hypothesis>=6.100",
+    "mypy>=1.10",
+]
+
+[project.urls]
+Homepage = "https://github.com/darrshangovender/closed-loop-v3"
+Repository = "https://github.com/darrshangovender/closed-loop-v3"
+Issues = "https://github.com/darrshangovender/closed-loop-v3/issues"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.metadata]
+allow-direct-references = true
+
+[tool.hatch.build.targets.wheel]
+packages = ["closed_loop_v3"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra -q"
+pythonpath = ["."]
+markers = [
+    "data: needs the C-MAPSS files (CLOSED_LOOP_V2_DATA or data/cmapss); skipped when absent",
+    "slow: takes more than about 20 s",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.format]
+exclude = ["docs/adr/*.md"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+
+[tool.mypy]
+python_version = "3.11"
+files = ["closed_loop_v3", "benchmarks", "scripts"]
+warn_unused_ignores = true
+ignore_missing_imports = true
