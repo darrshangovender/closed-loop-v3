@@ -3,7 +3,7 @@
 All notable changes to this project are recorded here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
-## [0.3.0] - Unreleased
+## [0.3.0] - 2026-12-14
 
 The data are NASA's C-MAPSS turbofan trajectories, which are simulated by NASA's C-MAPSS engine
 model, not field data. The repository does not redistribute them.
